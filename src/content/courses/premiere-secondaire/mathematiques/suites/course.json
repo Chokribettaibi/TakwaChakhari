@@ -1,0 +1,26 @@
+{
+ "title": "Suites",
+ "description": "Récurrence, arithmétiques",
+ "objectives": [
+  "Connaître la formule clé",
+  "L’appliquer sur un exemple"
+ ],
+ "lessons": [
+  {
+   "title": "La formule à retenir",
+   "text": "$u_n=u_0+nr$",
+   "graph": {
+    "type": "polynome",
+    "coeffs": [
+     2,
+     3
+    ]
+   },
+   "note": "Vérifiez les conditions avant d’appliquer la formule."
+  },
+  {
+   "title": "Exemple et résumé",
+   "text": "Avec $u_0=2$ et $r=3$, $u_4=14$. Retenez : $u_n=u_0+nr$"
+  }
+ ]
+}

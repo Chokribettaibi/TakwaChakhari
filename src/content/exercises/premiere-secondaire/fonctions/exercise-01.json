@@ -1,0 +1,36 @@
+{
+ "title": "Images et parité",
+ "difficulty": "facile",
+ "subject": "mathematiques",
+ "questions": [
+  {
+   "type": "qcm",
+   "q": "Que vaut $f(3)$ si $f(x)=x^2$ ?",
+   "answer": "9",
+   "points": 2,
+   "correction": "$3^2=9$",
+   "hint": "Multipliez 3 par lui-même.",
+   "choices": [
+    "6",
+    "9",
+    "12"
+   ]
+  },
+  {
+   "type": "vf",
+   "q": "La fonction $x^2$ est paire.",
+   "answer": "Vrai",
+   "points": 1,
+   "correction": "$f(-x)=f(x)$",
+   "hint": "Comparez $f(-x)$ et $f(x)$."
+  },
+  {
+   "type": "texte",
+   "q": "Résoudre $2x+4=10$. $x=$ ?",
+   "answer": "3",
+   "points": 2,
+   "correction": "$2x=6$ donc $x=3$.",
+   "hint": ""
+  }
+ ]
+}

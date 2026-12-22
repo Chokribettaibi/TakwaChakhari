@@ -1,0 +1,162 @@
+{
+ "title": "Devoir de contrôle n° 1, 3ème Économie-Services",
+ "year": "2026-2027",
+ "duration": 60,
+ "questions": [
+  {
+   "type": "qcm",
+   "q": "Ex.1.1 : médiane de 13, 13, 8, 7, 17, 13, 17, 8, 7 ?",
+   "answer": "13",
+   "points": 1,
+   "correction": "Série ordonnée : 7,7,8,8,13,13,13,17,17. La 5e valeur est 13.",
+   "choices": [
+    "17",
+    "10,5",
+    "13",
+    "9"
+   ]
+  },
+  {
+   "type": "qcm",
+   "q": "Ex.1.2 : limite en $+\\infty$ de la suite arithmétique de raison $-2$ et $U_0=1$ ?",
+   "answer": "$-\\infty$",
+   "points": 1,
+   "correction": "$U_n=1-2n$ tend vers $-\\infty$.",
+   "choices": [
+    "$0$",
+    "$-\\infty$",
+    "$+\\infty$",
+    "Pas de limite"
+   ]
+  },
+  {
+   "type": "qcm",
+   "q": "Ex.1.3 : étendue de 12, 15, 18, 19, 20, 30, 35, 45, 102 ?",
+   "answer": "90",
+   "points": 1,
+   "correction": "102 − 12 = 90.",
+   "choices": [
+    "99",
+    "90",
+    "100",
+    "101"
+   ]
+  },
+  {
+   "type": "qcm",
+   "q": "Ex.1.4 : la suite $U_n=n^2+1$ est :",
+   "answer": "Ni l’une ni l’autre",
+   "points": 1,
+   "correction": "Les premiers termes 1, 2, 5 n’ont ni différence ni quotient constant.",
+   "choices": [
+    "Arithmétique",
+    "Géométrique",
+    "Ni l’une ni l’autre"
+   ]
+  },
+  {
+   "type": "qcm",
+   "q": "Ex.1.5 : limite de $U_n=(-\\frac12)^n$ ?",
+   "answer": "$0$",
+   "points": 1,
+   "correction": "$|-\\frac12|<1$.",
+   "choices": [
+    "$0$",
+    "$+\\infty$",
+    "$-\\infty$",
+    "N’existe pas"
+   ]
+  },
+  {
+   "type": "texte",
+   "q": "Ex.2 : notes d’une classe. $\\begin{array}{c|cccccccc}x_i&2&4&5&7&9&10&12&16\\\\\\hline n_i&1&3&5&3&8&5&4&2\\end{array}$ Effectif total ?",
+   "answer": "31",
+   "points": 1,
+   "correction": "1+3+5+3+8+5+4+2 = 31."
+  },
+  {
+   "type": "texte",
+   "q": "Ex.2 : moyenne (arrondie au centième) ?",
+   "answer": "8.45",
+   "points": 1,
+   "correction": "$\\bar x=262/31\\approx8{,}45$."
+  },
+  {
+   "type": "redaction",
+   "q": "Ex.2 : déterminer les effectifs cumulés croissants.",
+   "answer": "",
+   "points": 1,
+   "correction": "1, 4, 9, 12, 20, 25, 29, 31."
+  },
+  {
+   "type": "redaction",
+   "q": "Ex.2 : écart-type. (Indication de l’énoncé : V = 23,83.)",
+   "answer": "",
+   "points": 1,
+   "correction": "Attention : avec ce tableau, $V=\\frac{2560}{31}-\\bar x^2\\approx11{,}15$, donc $\\sigma\\approx3{,}34$. L’indication 23,83 ne correspond pas aux données."
+  },
+  {
+   "type": "redaction",
+   "q": "Ex.2 : médiane, premier et troisième quartiles.",
+   "answer": "",
+   "points": 1,
+   "correction": "Me = 9 (16e valeur), Q1 = 5 (8e), Q3 = 10 (24e)."
+  },
+  {
+   "type": "redaction",
+   "q": "Ex.2 : intervalle interquartile.",
+   "answer": "",
+   "points": 1,
+   "correction": "[5 ; 10], écart interquartile 5."
+  },
+  {
+   "type": "redaction",
+   "q": "Ex.2 : étendue et mode.",
+   "answer": "",
+   "points": 1,
+   "correction": "Étendue 16 − 2 = 14, mode 9."
+  },
+  {
+   "type": "redaction",
+   "q": "Ex.3 : $U_0=2$, $U_{n+1}=2U_n-1$. Calculer $U_1$ et $U_2$.",
+   "answer": "",
+   "points": 1,
+   "correction": "$U_1=3$, $U_2=5$."
+  },
+  {
+   "type": "redaction",
+   "q": "Ex.3 : montrer que $U$ n’est ni arithmétique ni géométrique.",
+   "answer": "",
+   "points": 1,
+   "correction": "$U_1-U_0=1\\ne U_2-U_1=2$ et $\\frac32\\ne\\frac53$."
+  },
+  {
+   "type": "redaction",
+   "q": "Ex.3 : $V_n=U_n-1$. Montrer que $V$ est géométrique (raison, premier terme).",
+   "answer": "",
+   "points": 2,
+   "correction": "$V_{n+1}=2U_n-2=2V_n$ : raison 2, $V_0=1$."
+  },
+  {
+   "type": "redaction",
+   "q": "Ex.3 : exprimer $V_n$ puis $U_n$ en fonction de $n$.",
+   "answer": "",
+   "points": 2,
+   "correction": "$V_n=2^n$ et $U_n=2^n+1$."
+  },
+  {
+   "type": "redaction",
+   "q": "Ex.3 : calculer $\\lim V_n$ et $\\lim U_n$.",
+   "answer": "",
+   "points": 1,
+   "correction": "Les deux valent $+\\infty$."
+  },
+  {
+   "type": "redaction",
+   "q": "Ex.3 : $S=V_0+…+V_5$ et $S'=U_0+…+U_5$.",
+   "answer": "",
+   "points": 1,
+   "correction": "$S=2^6-1=63$ et $S'=63+6=69$."
+  }
+ ]
+}

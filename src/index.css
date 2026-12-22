@@ -1,0 +1,11 @@
+@import "tailwindcss";
+body{font-family:Manrope,system-ui,sans-serif;background:#071329;color:#fff}
+@layer components{
+.wrap{@apply mx-auto max-w-6xl px-5}
+.btn{@apply inline-flex items-center gap-2 rounded-full bg-linear-to-r from-blue-500 to-violet-500 px-6 py-3 text-sm font-semibold transition hover:-translate-y-0.5 hover:shadow-lg hover:shadow-blue-500/30}
+.card{@apply rounded-2xl border border-blue-300/25 bg-[#0f1d3d] p-5}
+.field{@apply w-full rounded-lg border border-blue-300/30 bg-[#0b1733] p-2 sm:w-auto}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}canvas{display:none}}
+.jxgbox{background:transparent!important;border:0!important}
+.jxgbox div{color:#cbd5f5!important}

@@ -1,0 +1,20 @@
+{
+ "title": "Probabilités",
+ "description": "Lois, diagrammes, calculs",
+ "objectives": [
+  "Connaître la formule clé",
+  "L’appliquer sur un exemple"
+ ],
+ "lessons": [
+  {
+   "title": "La formule à retenir",
+   "text": "$P(A)=\\frac{\\text{cas favorables}}{\\text{cas possibles}}$ (équiprobabilité)",
+   "graph": null,
+   "note": "Vérifiez les conditions avant d’appliquer la formule."
+  },
+  {
+   "title": "Exemple et résumé",
+   "text": "Avec un dé équilibré, $P(\\text{pair})=\\frac12$. Retenez : $P(A)=\\frac{\\text{cas favorables}}{\\text{cas possibles}}$ (équiprobabilité)"
+  }
+ ]
+}

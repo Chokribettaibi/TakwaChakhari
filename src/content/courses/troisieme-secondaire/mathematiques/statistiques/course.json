@@ -1,0 +1,18 @@
+{
+ "title": "Statistiques (3ème Éco-Services)",
+ "description": "Position et dispersion",
+ "objectives": [
+  "Maîtriser les définitions",
+  "Préparer le devoir de contrôle"
+ ],
+ "lessons": [
+  {
+   "title": "Moyenne et variance",
+   "text": "$\\bar x=\\frac{\\sum n_ix_i}{N}$ et $V=\\frac{\\sum n_ix_i^2}{N}-\\bar x^2$, $\\sigma=\\sqrt V$."
+  },
+  {
+   "title": "Médiane et quartiles",
+   "text": "Classer les valeurs, puis lire les effectifs cumulés aux rangs voisins de $N/4$, $N/2$ et $3N/4$."
+  }
+ ]
+}

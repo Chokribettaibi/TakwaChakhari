@@ -1,0 +1,24 @@
+{
+ "title": "Algèbre",
+ "description": "Équations et identités",
+ "objectives": [
+  "Connaître la formule clé",
+  "L’appliquer sur un exemple"
+ ],
+ "lessons": [
+  {
+   "title": "La formule à retenir",
+   "text": "$(a+b)^2=a^2+2ab+b^2$",
+   "graph": null,
+   "note": "Vérifiez les conditions avant d’appliquer la formule."
+  },
+  {
+   "title": "Exemple et résumé",
+   "text": "$(x+3)^2=x^2+6x+9$ Retenez : $(a+b)^2=a^2+2ab+b^2$"
+  },
+  {
+   "title": "Exemple simple",
+   "text": "$(x+3)^2=x^2+6x+9$ Retenez : $(a+b)^2=a^2+2ab+b^2$"
+  }
+ ]
+}

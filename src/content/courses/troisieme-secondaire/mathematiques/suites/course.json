@@ -1,0 +1,18 @@
+{
+ "title": "Suites (3ème Éco-Services)",
+ "description": "Arithmétiques, géométriques, limites",
+ "objectives": [
+  "Maîtriser les définitions",
+  "Préparer le devoir de contrôle"
+ ],
+ "lessons": [
+  {
+   "title": "Deux familles",
+   "text": "Arithmétique : $U_n=U_0+nr$. Géométrique : $U_n=U_0q^n$."
+  },
+  {
+   "title": "Limites et sommes",
+   "text": "Si $|q|<1$, $q^n\\to0$ ; si $q>1$, $q^n\\to+\\infty$. $1+q+\\dots+q^n=\\frac{q^{n+1}-1}{q-1}$ pour $q\\ne1$."
+  }
+ ]
+}
